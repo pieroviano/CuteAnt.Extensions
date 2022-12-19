@@ -3,7 +3,7 @@
   <Import Project="..\nuget.dotnet.props" />
   
   <PropertyGroup>
-    <TargetFrameworks>net40</TargetFrameworks>
+    <TargetFrameworks>net35;net40</TargetFrameworks>
     <RootNamespace>System.Security.Claims</RootNamespace>
     <AssemblyName>System.Security.Claims</AssemblyName>
     <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
