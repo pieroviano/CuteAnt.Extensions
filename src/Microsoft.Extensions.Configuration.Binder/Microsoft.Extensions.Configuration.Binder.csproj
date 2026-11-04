@@ -16,7 +16,7 @@
     </ItemGroup>
     <Import Condition="Exists('$(UserProfile)\.nuget\packages\net4x.nugetutility\$(NuGetUtilityVersion)\build\NuGet.Utility.targets')" Project="$(UserProfile)\.nuget\packages\net4x.nugetutility\$(NuGetUtilityVersion)\build\NuGet.Utility.targets" />
     <ItemGroup>
-        <PackageReference Include="Net4x.NuGetUtility" PrivateAssets="All" Version="$(NuGetUtilityVersion)" />
+        <PackageReference Include="Net4x.CleanCache" Version="1.0.0" PrivateAssets="All" />
         <PackageReference Include="Net20.TypeInfo" Version="$(Net35TypeInfoVersion).$(VersionBuildSuffix)" Aliases="ti" Condition="'$(TargetFramework)'=='net40' or '$(TargetFramework)'=='net45' or '$(TargetFramework)'=='net451'" />
         <PackageReference Include="Net4x.MinimalLinq" Version="$(Net4xBaseTypesVersion).$(VersionBuildSuffix)" Aliases="ml" />
     </ItemGroup>

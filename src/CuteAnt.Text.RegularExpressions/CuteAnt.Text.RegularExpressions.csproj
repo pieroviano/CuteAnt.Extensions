@@ -6,16 +6,14 @@
     </PropertyGroup>
     <Import Project="..\version.donet.props" />
     <Import Project="..\nuget.dotnet.props" />
-    <Import Condition="Exists('$(UserProfile)\.nuget\packages\net4x.nugetutility\$(NuGetUtilityVersion)\build\NuGet.Utility.props')" Project="$(UserProfile)\.nuget\packages\net4x.nugetutility\$(NuGetUtilityVersion)\build\NuGet.Utility.props" />
     <PropertyGroup>
         <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>
     <ItemGroup>
         <None Include="README.md" Link="README.md" Pack="true" PackagePath="\README.md" />
     </ItemGroup>
-    <Import Condition="Exists('$(UserProfile)\.nuget\packages\net4x.nugetutility\$(NuGetUtilityVersion)\build\NuGet.Utility.targets')" Project="$(UserProfile)\.nuget\packages\net4x.nugetutility\$(NuGetUtilityVersion)\build\NuGet.Utility.targets" />
     <ItemGroup>
-        <PackageReference Include="Net4x.NuGetUtility" PrivateAssets="All" Version="$(NuGetUtilityVersion)" />
+        <PackageReference Include="Net4x.CleanCache" Version="1.0.0" PrivateAssets="All" />
     </ItemGroup>
     <PropertyGroup>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
