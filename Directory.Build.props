@@ -275,10 +275,16 @@
 			</PropertyGroup>
 		</Otherwise>
 	</Choose>
-  <PropertyGroup>
-    <CleanCacheVersion Condition="'$(CleanCacheVersion)'==''">1.0.0</CleanCacheVersion>
-  </PropertyGroup>
-  <ItemGroup>
-    <PackageReference Include="Net4x.CleanCache" Version="$(CleanCacheVersion)" PrivateAssets="All" />
-  </ItemGroup>
+	<PropertyGroup>
+		<CleanCacheVersion Condition="'$(CleanCacheVersion)'==''">1.0.0</CleanCacheVersion>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Net4x.CleanCache" Version="$(CleanCacheVersion)" PrivateAssets="All" />
+	</ItemGroup>
+	<PropertyGroup>
+		<PackageIcon>nuget-icon.png</PackageIcon>
+	</PropertyGroup>
+	<ItemGroup>
+		<None Include="$(MSBuildThisFileDirectory)nuget-icon.png" Pack="true" PackagePath="\" />
+	</ItemGroup>
 </Project>
