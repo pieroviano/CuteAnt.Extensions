@@ -1,7 +1,7 @@
 <Project>
   <!-- Set common properties regarding assembly information and nuget packages -->
   <PropertyGroup>
-    <Authors>Seabiscuit</Authors>
+    <Authors>Piero Viano</Authors>
     <PackageProjectUrl>https://github.com/pieroviano/CuteAnt.Extensions</PackageProjectUrl>
     <RepositoryType>git</RepositoryType>
     <RepositoryUrl>https://github.com/pieroviano/CuteAnt.Extensions.git</RepositoryUrl>
