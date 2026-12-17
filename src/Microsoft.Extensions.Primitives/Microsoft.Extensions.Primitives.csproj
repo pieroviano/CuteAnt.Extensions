@@ -26,7 +26,7 @@
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
-        <Title>Ms.Extensions.Primitives-net40-net451-fork</Title>
+        <Title>Ms.Extensions.Primitives-net35-fork</Title>
         <Description>Primitives shared by framework extensions.</Description>
         <PackageTags>primitives</PackageTags>
     </PropertyGroup>

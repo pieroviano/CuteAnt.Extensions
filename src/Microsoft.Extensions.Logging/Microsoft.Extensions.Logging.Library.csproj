@@ -28,7 +28,7 @@
         <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
-        <Title>Ms.Extensions.Logging-net40-net451-fork</Title>
+        <Title>Ms.Extensions.Logging-net35-fork</Title>
         <Description>Logging infrastructure default implementation for Ms.Extensions.Logging.</Description>
         <PackageTags>logging</PackageTags>
     </PropertyGroup>

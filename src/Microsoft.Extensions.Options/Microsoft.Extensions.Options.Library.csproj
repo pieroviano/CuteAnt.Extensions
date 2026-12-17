@@ -25,7 +25,7 @@
         <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
-        <Title>Ms.Extensions.Options-net40-net451-fork</Title>
+        <Title>Ms.Extensions.Options-net35-fork</Title>
         <Description>Provides a strongly typed way of specifying and accessing settings using dependency injection.</Description>
         <PackageTags>aspnetcore;options</PackageTags>
     </PropertyGroup>

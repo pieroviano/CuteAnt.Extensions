@@ -25,7 +25,7 @@
         <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
-        <Title>Corefx.Buffers-net40-fork</Title>
+        <Title>Corefx.Buffers-net35-fork</Title>
         <Description>Provides resource pooling of any type for performance-critical applications that allocate and deallocate objects frequently.</Description>
         <PackageTags>buffer</PackageTags>
     </PropertyGroup>

@@ -28,7 +28,7 @@
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
         <Description>INI configuration provider implementation for Ms.Extensions.Configuration.</Description>
-        <Title>Ms.Extensions.Configuration.Ini-net40-net451-fork</Title>
+        <Title>Ms.Extensions.Configuration.Ini-net35-fork</Title>
         <PackageTags>configuration</PackageTags>
     </PropertyGroup>
     <PropertyGroup>

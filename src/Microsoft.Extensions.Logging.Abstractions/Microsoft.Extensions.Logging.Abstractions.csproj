@@ -34,7 +34,7 @@
         <PackageReference Include="Net20.TypeInfo" Version="$(Net35TypeInfoVersion).$(VersionBuildSuffix)" />
     </ItemGroup>
     <PropertyGroup Label="NuGet">
-        <Title>Ms.Extensions.Logging.Abstractions-net40-net451-fork</Title>
+        <Title>Ms.Extensions.Logging.Abstractions-net35-fork</Title>
         <Description>Logging abstractions for Ms.Extensions.Logging.</Description>
         <PackageTags>logging</PackageTags>
     </PropertyGroup>

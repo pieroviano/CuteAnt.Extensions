@@ -25,7 +25,7 @@
         <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
-        <Title>Corefx.Security.Claims-net40-fork</Title>
+        <Title>Corefx.Security.Claims-net35-fork</Title>
         <Description>Provides classes that implement claims-based identity in the .NET Framework, including classes that represent claims, claims-based identities, and claims-based principals.</Description>
         <PackageTags>claims</PackageTags>
     </PropertyGroup>

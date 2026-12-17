@@ -24,7 +24,7 @@
         <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
-        <Title>Corefx.Text.RegularExpressions-net40-fork</Title>
+        <Title>Corefx.Text.RegularExpressions-net35-fork</Title>
         <Description>Provides the System.Text.RegularExpressions.Regex class, an implementation of a regular expression engine.</Description>
         <PackageTags>Regular</PackageTags>
     </PropertyGroup>

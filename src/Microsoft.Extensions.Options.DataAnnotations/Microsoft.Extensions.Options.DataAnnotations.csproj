@@ -30,7 +30,7 @@
         <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
-        <Title>Ms.Extensions.Options.DataAnnotations-net40-net451-fork</Title>
+        <Title>Ms.Extensions.Options.DataAnnotations-net35-fork</Title>
         <Description>Provides additional DataAnnotations specific functionality related to Options.</Description>
         <PackageTags>aspnetcore;configuration;options</PackageTags>
     </PropertyGroup>

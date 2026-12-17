@@ -27,7 +27,7 @@
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
         <Description>File provider for files in embedded resources for Ms.Extensions.FileProviders.</Description>
-        <Title>Ms.Extensions.FileProviders.Embedded-net40-net451-fork</Title>
+        <Title>Ms.Extensions.FileProviders.Embedded-net35-fork</Title>
         <PackageTags>files;filesystem</PackageTags>
     </PropertyGroup>
     <PropertyGroup>

@@ -28,7 +28,7 @@
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
         <Description>Extension methods for configuring file-based configuration providers for Ms.Extensions.Configuration.</Description>
-        <Title>Ms.Extensions.Configuration.FileExtensions-net40-net451-fork</Title>
+        <Title>Ms.Extensions.Configuration.FileExtensions-net35-fork</Title>
         <PackageTags>configuration</PackageTags>
     </PropertyGroup>
     <PropertyGroup>

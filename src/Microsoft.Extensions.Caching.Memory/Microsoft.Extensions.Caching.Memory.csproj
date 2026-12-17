@@ -30,7 +30,7 @@
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
         <Description>In-memory cache implementation of Ms.Extensions.Caching.Memory.IMemoryCache.</Description>
-        <Title>Ms.Extensions.Caching.Memory-net451-fork</Title>
+        <Title>Ms.Extensions.Caching.Memory-net35-fork</Title>
         <PackageTags>cache;memorycache</PackageTags>
     </PropertyGroup>
     <PropertyGroup>

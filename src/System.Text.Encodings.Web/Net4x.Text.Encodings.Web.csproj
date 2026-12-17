@@ -28,7 +28,7 @@
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
-        <Title>Corefx.Text.Encodings.Web-net40-fork</Title>
+        <Title>Corefx.Text.Encodings.Web-net35-fork</Title>
         <Description>Provides types for encoding and escaping strings for use in JavaScript, HyperText Markup Language (HTML), and uniform resource locators (URL).</Description>
         <PackageTags>primitives</PackageTags>
     </PropertyGroup>

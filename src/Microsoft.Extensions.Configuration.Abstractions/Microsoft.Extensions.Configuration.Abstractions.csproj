@@ -26,7 +26,7 @@
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
         <Description>Abstractions of key-value pair based configuration.</Description>
-        <Title>Ms.Extensions.Configuration.Abstractions-net40-net451-fork</Title>
+        <Title>Ms.Extensions.Configuration.Abstractions-net35-fork</Title>
         <PackageTags>configuration</PackageTags>
     </PropertyGroup>
     <PropertyGroup>

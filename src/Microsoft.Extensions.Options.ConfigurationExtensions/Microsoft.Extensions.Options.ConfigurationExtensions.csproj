@@ -27,7 +27,7 @@
         <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
-        <Title>Ms.Extensions.Options.ConfigurationExtensions-net40-net451-fork</Title>
+        <Title>Ms.Extensions.Options.ConfigurationExtensions-net35-fork</Title>
         <Description>Provides additional configuration specific functionality related to Options.</Description>
         <PackageTags>aspnetcore;configuration;options</PackageTags>
     </PropertyGroup>

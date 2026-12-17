@@ -20,7 +20,7 @@
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
         <Description>File system globbing to find files matching a specified pattern.</Description>
-        <Title>Ms.Extensions.FileSystemGlobbing-net40-net451-fork</Title>
+        <Title>Ms.Extensions.FileSystemGlobbing-net35-fork</Title>
         <PackageTags>files;filesystem;glob;globbing</PackageTags>
     </PropertyGroup>
     <PropertyGroup>

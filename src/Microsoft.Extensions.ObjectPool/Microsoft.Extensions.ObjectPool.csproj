@@ -25,7 +25,7 @@
         <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
-        <Title>Ms.Extensions.ObjectPool-net40-net451-fork</Title>
+        <Title>Ms.Extensions.ObjectPool-net35-fork</Title>
         <Description>A simple object pool implementation.</Description>
         <PackageTags>pooling</PackageTags>
     </PropertyGroup>

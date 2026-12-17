@@ -20,7 +20,7 @@
         <DefineConstants>$(DefineConstants);ActivatorUtilities_In_DependencyInjection</DefineConstants>
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
-        <Title>Ms.Extensions.DependencyInjection.Abstractions-net40-net451-fork</Title>
+        <Title>Ms.Extensions.DependencyInjection.Abstractions-net35-fork</Title>
         <Description>Abstractions for dependency injection.</Description>
         <PackageTags>dependencyinjection;di</PackageTags>
     </PropertyGroup>

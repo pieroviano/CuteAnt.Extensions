@@ -30,7 +30,7 @@
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
         <Description>Functionality to bind an object to data in configuration providers for Ms.Extensions.Configuration.</Description>
-        <Title>Ms.Extensions.Configuration.Binder-net40-net451-fork</Title>
+        <Title>Ms.Extensions.Configuration.Binder-net35-fork</Title>
         <PackageTags>configuration</PackageTags>
     </PropertyGroup>
     <PropertyGroup>

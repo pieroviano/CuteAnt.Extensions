@@ -29,7 +29,7 @@
     </PropertyGroup>
     <PropertyGroup Label="NuGet">
         <Description>Environment variables configuration provider implementation for Ms.Extensions.Configuration.</Description>
-        <Title>Ms.Extensions.Configuration.EnvironmentVariables-net40-net451-fork</Title>
+        <Title>Ms.Extensions.Configuration.EnvironmentVariables-net35-fork</Title>
         <PackageTags>configuration;envvar;environmentvariable</PackageTags>
     </PropertyGroup>
     <PropertyGroup>
