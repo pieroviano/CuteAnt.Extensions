@@ -4,14 +4,14 @@ namespace CuteAnt
 {
   internal class AssemblyInfo
   {
-    /// <summary>Copyright (c) 2000-2016 CuteAnt Development Team</summary>
-    public const String AssemblyCopyright = "Copyright (c) 2000-2017 CuteAnt Development Team";
+    /// <summary>Copyright (c) 2000-2016 Piero Viano</summary>
+    public const String AssemblyCopyright = "Copyright (c) 2000-2026 Piero Viano";
 
-    /// <summary>CuteAnt Development Team</summary>
-    public const String AssemblyCompany = "CuteAnt Development Team(cuteant@outlook.com)";
+    /// <summary>Piero Viano</summary>
+    public const String AssemblyCompany = "Piero Viano(piero.viano@gmail.com)";
 
-    /// <summary>CuteAnt Development Team</summary>
-    public const String AssemblyEmail = "cuteant@outlook.com";
+    /// <summary>Piero Viano</summary>
+    public const String AssemblyEmail = "piero.viano@gmail.com";
 
     /// <summary>CuteAnt</summary>
     public const String AssemblyProduct = "CuteAnt";

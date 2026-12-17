@@ -2,9 +2,9 @@
   <!-- Set common properties regarding assembly information and nuget packages -->
   <PropertyGroup>
     <Authors>Seabiscuit</Authors>
-    <PackageProjectUrl>https://github.com/cuteant/CuteAnt.Extensions</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/pieroviano/CuteAnt.Extensions</PackageProjectUrl>
     <RepositoryType>git</RepositoryType>
-    <RepositoryUrl>https://github.com/cuteant/CuteAnt.Extensions.git</RepositoryUrl>
+    <RepositoryUrl>https://github.com/pieroviano/CuteAnt.Extensions.git</RepositoryUrl>
     <NeutralLanguage>en-US</NeutralLanguage>
     <IncludeSymbols>false</IncludeSymbols>
     <IncludeSource>false</IncludeSource>
