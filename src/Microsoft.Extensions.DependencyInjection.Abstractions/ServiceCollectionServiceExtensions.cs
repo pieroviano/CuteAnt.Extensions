@@ -568,7 +568,12 @@ namespace Microsoft.Extensions.DependencyInjection
                 throw new ArgumentNullException(nameof(implementationFactory));
             }
 
+#if NET35 || NET30 || NET20
+            // Func<> is not covariant here: without the wrapper the factory binds to the instance overload
+            return services.AddSingleton(typeof(TService), provider => implementationFactory(provider));
+#else
             return services.AddSingleton(typeof(TService), implementationFactory);
+#endif
         }
 
         /// <summary>
@@ -599,7 +604,12 @@ namespace Microsoft.Extensions.DependencyInjection
                 throw new ArgumentNullException(nameof(implementationFactory));
             }
 
+#if NET35 || NET30 || NET20
+            // Func<> is not covariant here: without the wrapper the factory binds to the instance overload
+            return services.AddSingleton(typeof(TService), provider => implementationFactory(provider));
+#else
             return services.AddSingleton(typeof(TService), implementationFactory);
+#endif
         }
 
         /// <summary>

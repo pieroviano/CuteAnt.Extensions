@@ -570,7 +570,17 @@ namespace Microsoft.Extensions.DependencyInjection.Extensions
             Func<IServiceProvider, TService> implementationFactory)
             where TService : class
         {
+#if NET35 || NET30 || NET20
+            // Func<> is not covariant here: without the wrapper the factory binds to the instance overload
+            if (implementationFactory == null)
+            {
+                throw new ArgumentNullException(nameof(implementationFactory));
+            }
+
+            services.TryAdd(ServiceDescriptor.Singleton(typeof(TService), provider => implementationFactory(provider)));
+#else
             services.TryAdd(ServiceDescriptor.Singleton(implementationFactory));
+#endif
         }
 
         /// <summary>

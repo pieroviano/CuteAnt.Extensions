@@ -18,6 +18,11 @@ namespace Microsoft.Extensions.DependencyInjection
         /// </summary>
         public bool ValidateScopes { get; set; }
 
+#if NET35 || NET30 || NET20
+        // The compiled engines are not available on these targets
+        internal ServiceProviderMode Mode { get; set; } = ServiceProviderMode.Runtime;
+#else
         internal ServiceProviderMode Mode { get; set; } = ServiceProviderMode.Dynamic;
+#endif
     }
 }
