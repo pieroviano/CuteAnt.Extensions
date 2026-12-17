@@ -282,6 +282,9 @@
 		<PackageReference Include="Net4x.CleanCache" Version="$(CleanCacheVersion)" PrivateAssets="All" />
 	</ItemGroup>
 	<PropertyGroup>
+		<PackageProjectUrl>https://github.com/pieroviano/CuteAnt.Extensions</PackageProjectUrl>
+	</PropertyGroup>
+	<PropertyGroup>
 		<PackageIcon>nuget-icon.png</PackageIcon>
 	</PropertyGroup>
 	<ItemGroup>
